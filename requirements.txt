@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+numpy
+tqdm
+python-dotenv
+requests
+openai
+flask
